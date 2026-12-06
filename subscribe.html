@@ -47,6 +47,10 @@
     <button type="submit" class="btn btn-primary">Notify me at launch</button>
   </form>
   <p class="waitlist-note">We'll only email you about the launch. Unsubscribe anytime.</p>
+  <div class="hero-actions" style="justify-content:center;">
+    <a class="btn btn-ghost ks-follow" data-fallback="#waitlist">Follow on Kickstarter</a>
+    <span class="ks-pending">Our Kickstarter page opens soon — the waitlist works today.</span>
+  </div>
 </section>
 
 <!-- PLANNED TIERS -->
@@ -175,5 +179,6 @@
   const l = document.getElementById('navlinks');
   if (t) t.addEventListener('click', () => l.classList.toggle('open'));
 </script>
+<script src="/ks.js" defer></script>
 </body>
 </html>

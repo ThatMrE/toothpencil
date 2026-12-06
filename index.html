@@ -56,6 +56,10 @@
         <button type="submit" class="btn btn-primary">Notify me at launch</button>
       </form>
       <p class="waitlist-note">No spam, no charge today. Just one email when the campaign goes live.</p>
+      <div class="hero-actions">
+        <a class="btn btn-ghost ks-follow" data-fallback="subscribe.html#waitlist">Follow on Kickstarter</a>
+        <span class="ks-pending">Our Kickstarter page opens soon — the waitlist works today.</span>
+      </div>
     </div>
     <div class="hero-visual">
       <div class="pencil"><span class="band"></span><span class="logo">TOOTHPENCIL</span></div>
@@ -179,6 +183,7 @@
         <input type="email" name="email" placeholder="you@email.com" aria-label="Email address" required>
         <button type="submit" class="btn btn-gold">Notify me</button>
       </form>
+      <p style="margin-top:18px;"><a class="btn btn-light ks-follow" data-fallback="subscribe.html#waitlist">Follow on Kickstarter</a><span class="ks-pending on-dark"> &nbsp;Page opens soon.</span></p>
     </div>
   </div>
 </section>
@@ -222,5 +227,6 @@
   const l = document.getElementById('navlinks');
   if (t) t.addEventListener('click', () => l.classList.toggle('open'));
 </script>
+<script src="/ks.js" defer></script>
 </body>
 </html>
