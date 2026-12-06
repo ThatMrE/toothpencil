@@ -3,8 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Subscribe — Toothpencil Plans</title>
-<meta name="description" content="Choose a Toothpencil subscription. Miswak sticks and charcoal paste delivered on your schedule. Pause, skip, or cancel anytime. Free shipping, always.">
+<title>Join the Waitlist — Toothpencil</title>
+<meta name="description" content="Join the Toothpencil waitlist for early-bird access when our Kickstarter opens in spring 2027. See the planned reward tiers. Nothing is for sale yet.">
+<link rel="canonical" href="https://toothpencil.com/subscribe.html">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Join the Toothpencil Waitlist">
+<meta property="og:description" content="Early-bird access when our Kickstarter opens, spring 2027. See the planned reward tiers.">
+<meta property="og:url" content="https://toothpencil.com/subscribe.html">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -17,123 +24,114 @@
     <a href="index.html" class="brand"><span class="mark"></span>Toothpencil</a>
     <nav class="nav-links" id="navlinks">
       <a href="index.html">Home</a>
-      <a href="product.html">Shop</a>
+      <a href="product.html">The Product</a>
       <a href="about.html">Our Story</a>
-      <a href="subscribe.html" class="active">Subscribe</a>
+      <a href="subscribe.html" class="active">Join the Waitlist</a>
     </nav>
     <div class="nav-cta">
-      <a href="#plans" class="btn btn-primary">See Plans</a>
+      <a href="#waitlist" class="btn btn-primary">Notify me</a>
       <button class="nav-toggle" id="navtoggle" aria-label="Menu">☰</button>
     </div>
   </div>
 </header>
 
-<!-- PAGE HERO -->
-<section class="page-hero">
-  <span class="eyebrow">Subscriptions</span>
-  <h1>Never run out of fresh.</h1>
-  <p>Pick a cadence, and your Toothpencil refills and charcoal paste show up right on time. Pause, skip, or cancel whenever — no commitment, no plastic, no hassle.</p>
+<!-- PAGE HERO + WAITLIST -->
+<section class="page-hero" id="waitlist">
+  <span class="soon-pill"><span class="dot"></span>Coming to Kickstarter · Spring 2027</span>
+  <h1 style="margin-top:18px;">Be first in line.</h1>
+  <p>Toothpencil launches on Kickstarter in spring 2027. Join the waitlist for early-bird pricing and a heads-up the morning the campaign opens. No charge today — nothing here is for sale yet.</p>
+  <form class="waitlist-form" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html" style="margin:26px auto 0; justify-content:center;">
+    <input type="hidden" name="form-name" value="waitlist">
+    <p class="hp-field"><label>Leave this empty: <input name="bot-field"></label></p>
+    <input type="email" name="email" placeholder="you@email.com" aria-label="Email address" required>
+    <button type="submit" class="btn btn-primary">Notify me at launch</button>
+  </form>
+  <p class="waitlist-note">We'll only email you about the launch. Unsubscribe anytime.</p>
 </section>
 
-<!-- PLANS -->
-<section id="plans">
+<!-- PLANNED TIERS -->
+<section>
   <div class="wrap">
+    <div class="planned-banner">
+      <span class="tagword">Planned rewards — not on sale.</span>
+      <p>These are the pledge tiers we expect to offer on Kickstarter. Prices and contents are provisional and may change before launch. You can't buy them today; the waitlist is how you get them first.</p>
+    </div>
+    <div class="section-head center" style="margin-left:auto;margin-right:auto;">
+      <span class="eyebrow">A preview</span>
+      <h2>Planned pledge tiers.</h2>
+    </div>
     <div class="plans">
       <div class="plan">
-        <span class="tag" style="background:var(--cream-deep);">Solo</span>
-        <h3>The Minimalist</h3>
-        <div class="price">$9<small>/mo</small></div>
-        <p class="plan-desc">Just the essentials for one mouth.</p>
+        <span class="tag" style="background:var(--cream-deep);">Early bird</span>
+        <h3>Starter Kit</h3>
+        <div class="price">~$25<small> pledge</small></div>
+        <p class="plan-desc">Limited early-bird pricing for the first backers.</p>
         <ul>
-          <li>1 Toothpencil refill / month</li>
-          <li>Charcoal paste every 2 months</li>
-          <li>Free carbon-neutral shipping</li>
-          <li>Pause or cancel anytime</li>
+          <li>2 Toothpencil sticks</li>
+          <li>Charcoal paste</li>
+          <li>Cedar sharpener + travel tin</li>
         </ul>
-        <a href="#checkout" class="btn btn-ghost">Choose Minimalist</a>
+        <a href="#waitlist" class="btn btn-ghost">Join to reserve</a>
       </div>
 
       <div class="plan featured">
-        <span class="tag">Most popular</span>
-        <h3>The Ritual</h3>
-        <div class="price">$12<small>/mo</small></div>
-        <p class="plan-desc">Our complete monthly experience.</p>
+        <span class="tag">Expected favorite</span>
+        <h3>Starter Kit</h3>
+        <div class="price">~$29<small> pledge</small></div>
+        <p class="plan-desc">The full kit at the standard campaign price.</p>
         <ul>
-          <li>2 Toothpencil refills / month</li>
-          <li>Fresh charcoal paste monthly</li>
-          <li>Cedar sharpener + travel tin included</li>
-          <li>Free shipping · plants a tree</li>
-          <li>60-day fresh-mouth guarantee</li>
+          <li>2 Toothpencil sticks</li>
+          <li>Charcoal paste</li>
+          <li>Cedar sharpener + travel tin</li>
+          <li>First refill included</li>
         </ul>
-        <a href="#checkout" class="btn btn-gold">Start the Ritual</a>
+        <a href="#waitlist" class="btn btn-gold">Join the waitlist</a>
       </div>
 
       <div class="plan">
-        <span class="tag" style="background:var(--sage);color:var(--cream);">Household</span>
-        <h3>The Family</h3>
-        <div class="price">$24<small>/mo</small></div>
-        <p class="plan-desc">Enough for the whole bathroom.</p>
+        <span class="tag" style="background:var(--sage);color:var(--cream);">For the home</span>
+        <h3>Family Bathroom</h3>
+        <div class="price">~$99<small> pledge</small></div>
+        <p class="plan-desc">Enough sticks and paste for a household of four.</p>
         <ul>
-          <li>Up to 4 Toothpencil refills / month</li>
-          <li>2 charcoal pastes monthly</li>
-          <li>2 sharpeners + tins included</li>
-          <li>Free shipping · plants 2 trees</li>
+          <li>2 Starter Kits</li>
+          <li>Two 3-packs of sticks</li>
+          <li>2 extra pastes</li>
         </ul>
-        <a href="#checkout" class="btn btn-ghost">Choose Family</a>
+        <a href="#waitlist" class="btn btn-ghost">Join to reserve</a>
       </div>
     </div>
-    <p class="center" style="color:var(--muted);font-size:0.9rem;margin-top:26px;">All plans ship free. Adjust quantity or frequency anytime from your account.</p>
+    <p class="center" style="color:var(--muted);font-size:0.9rem;margin-top:26px;">Subscriptions aren't offered on Kickstarter. After the campaign, we plan to offer refills at toothpencil.com — backers get their first refill in their tier.</p>
   </div>
 </section>
 
-<!-- WHY SUBSCRIBE -->
+<!-- WHY WAITLIST -->
 <section style="background:var(--cream);border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
   <div class="wrap">
     <div class="section-head center" style="margin-left:auto;margin-right:auto;">
-      <span class="eyebrow">Why subscribe</span>
-      <h2>Set it, and forget the plastic aisle.</h2>
+      <span class="eyebrow">Why join now</span>
+      <h2>The waitlist pays off.</h2>
     </div>
     <div class="grid-3">
-      <div class="card"><div class="ico">🔁</div><h3>Always in rhythm</h3><p>Refills arrive before you run low, so your ritual never skips a beat.</p></div>
-      <div class="card"><div class="ico">💸</div><h3>Save 20%</h3><p>Subscribers pay less than one-time buyers on every single order.</p></div>
-      <div class="card"><div class="ico">🎛️</div><h3>Total control</h3><p>Skip a month, change your cadence, or cancel in two clicks. No calls, ever.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- CHECKOUT MOCK -->
-<section id="checkout">
-  <div class="wrap" style="max-width:560px;">
-    <div class="section-head center" style="margin-left:auto;margin-right:auto;">
-      <span class="eyebrow">Almost there</span>
-      <h2>Start your Ritual plan.</h2>
-      <p>The most popular way to Toothpencil — $12/mo, cancel anytime.</p>
-    </div>
-    <div class="card">
-      <div style="display:flex;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:14px;">
-        <span>The Ritual — monthly</span><b>$12.00</b>
-      </div>
-      <div style="display:flex;justify-content:space-between;color:var(--muted);font-size:0.92rem;margin-bottom:6px;"><span>Shipping</span><span>Free</span></div>
-      <div style="display:flex;justify-content:space-between;color:var(--sage-deep);font-size:0.92rem;margin-bottom:16px;"><span>Subscriber discount</span><span>−20% applied</span></div>
-      <input type="email" placeholder="you@email.com" style="width:100%;padding:14px 16px;border:1.5px solid var(--line);border-radius:12px;font-family:var(--font-body);font-size:0.95rem;margin-bottom:12px;">
-      <a href="#" class="btn btn-primary" style="width:100%;justify-content:center;">Start subscription</a>
-      <p style="text-align:center;color:var(--muted);font-size:0.8rem;margin-top:12px;">🔒 This is a demo checkout — no payment is taken.</p>
+      <div class="card"><div class="ico">⏰</div><h3>Launch-day access</h3><p>Early-bird tiers are limited and tend to sell out first. Waitlist members hear the moment we open.</p></div>
+      <div class="card"><div class="ico">💬</div><h3>A say in the product</h3><p>We'll ask early members for feedback on sticks, paste, and packaging before the final run.</p></div>
+      <div class="card"><div class="ico">🔕</div><h3>No spam</h3><p>One launch email, plus the occasional honest update. We won't sell your address or flood your inbox.</p></div>
     </div>
   </div>
 </section>
 
 <!-- FAQ -->
-<section style="background:var(--cream);border-top:1px solid var(--line);">
+<section>
   <div class="wrap" style="max-width:820px;">
     <div class="section-head center" style="margin-left:auto;margin-right:auto;">
-      <span class="eyebrow">Subscription FAQ</span>
-      <h2>The fine print, in plain English.</h2>
+      <span class="eyebrow">Waitlist FAQ</span>
+      <h2>In plain English.</h2>
     </div>
     <div class="faq">
-      <details open><summary>Can I cancel anytime?</summary><p>Yes. Pause, skip, or cancel from your account in two clicks — no phone calls, no retention gauntlet.</p></details>
-      <details><summary>When am I charged?</summary><p>On the day each order ships. You'll always get an email a few days before so nothing's a surprise.</p></details>
-      <details><summary>Can I change how often it ships?</summary><p>Absolutely. Choose every 2, 4, 6, or 8 weeks, and switch whenever your ritual changes.</p></details>
-      <details><summary>What's the guarantee?</summary><p>Try it for 60 days. If your mouth doesn't feel cleaner, we'll refund your first box — sticks and all.</p></details>
+      <details open><summary>Am I paying anything now?</summary><p>No. The waitlist is free and there's no checkout. You'll only pay if and when you choose to back us on Kickstarter at launch.</p></details>
+      <details><summary>When does the campaign open?</summary><p>We're targeting spring 2027. Dates can move — waitlist members get the confirmed date first.</p></details>
+      <details><summary>What will you do with my email?</summary><p>Email you about the launch and the occasional update, and nothing else. We won't sell or share it. See our <a href="privacy.html">privacy page</a>.</p></details>
+      <details><summary>Can I get a subscription?</summary><p>Not on Kickstarter — it doesn't allow subscription projects. We plan to offer refills at toothpencil.com after we've shipped to backers.</p></details>
     </div>
   </div>
 </section>
@@ -144,33 +142,30 @@
     <div class="footer-grid">
       <div>
         <div class="brand" style="color:var(--cream);"><span class="mark"></span>Toothpencil</div>
-        <p class="tag">The ancient miswak ritual, reimagined for the modern bathroom. Plastic-free oral care that plants a tree with every order.</p>
+        <p class="tag">The ancient miswak ritual, reimagined for the modern bathroom. A plastic-free toothbrush you sharpen instead of replace. Coming to Kickstarter, spring 2027.</p>
       </div>
       <div class="footer-col">
-        <h4>Shop</h4>
-        <a href="product.html">The Toothpencil</a>
-        <a href="product.html">Charcoal Paste</a>
-        <a href="subscribe.html">Starter Kit</a>
-        <a href="subscribe.html">Gift a ritual</a>
-      </div>
-      <div class="footer-col">
-        <h4>Company</h4>
+        <h4>Explore</h4>
+        <a href="product.html">The Product</a>
         <a href="about.html">Our Story</a>
-        <a href="about.html">Sustainability</a>
-        <a href="about.html">The Science</a>
-        <a href="subscribe.html">Subscribe</a>
+        <a href="faq.html">FAQ</a>
       </div>
       <div class="footer-col">
-        <h4>Support</h4>
-        <a href="#">Contact</a>
-        <a href="#">Shipping</a>
-        <a href="#">Returns</a>
-        <a href="#">FAQ</a>
+        <h4>Campaign</h4>
+        <a href="subscribe.html">Join the Waitlist</a>
+        <a href="about.html#sustainability">Sustainability</a>
+        <a href="mailto:hello@toothpencil.com">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="accessibility.html">Accessibility</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Toothpencil. All rights reserved.</span>
-      <span>Privacy · Terms · Accessibility</span>
+      <span>© 2026 Toothpencil. A pre-launch project — nothing is for sale yet.</span>
+      <span>hello@toothpencil.com</span>
     </div>
   </div>
 </footer>

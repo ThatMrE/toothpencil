@@ -267,4 +267,41 @@ section { padding: 90px 0; }
   .plan.featured { transform: none; }
   .cta-band { padding: 44px 24px; }
   .hero-proof { flex-wrap: wrap; gap: 20px; }
+  .waitlist-form { flex-direction: column; align-items: stretch; }
 }
+
+/* ---------- Coming-soon badge ---------- */
+.soon-pill {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--sage-deep); color: var(--cream);
+  padding: 7px 16px; border-radius: 100px;
+  font-size: 0.78rem; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+}
+.soon-pill .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); display: inline-block; }
+
+/* ---------- Waitlist form ---------- */
+.waitlist-form { display: flex; gap: 10px; max-width: 480px; margin-top: 8px; }
+.waitlist-form input[type="email"] {
+  flex: 1; padding: 14px 18px; border: 1.5px solid var(--line); border-radius: 100px;
+  font-family: var(--font-body); font-size: 0.98rem; background: var(--paper); color: var(--charcoal);
+}
+.waitlist-form input[type="email"]:focus { outline: none; border-color: var(--sage-deep); }
+.waitlist-form.on-dark input[type="email"] { background: rgba(255,255,255,0.06); border-color: #3a382e; color: var(--cream); }
+.waitlist-note { font-size: 0.85rem; color: var(--muted); margin-top: 12px; }
+.waitlist-note.on-dark { color: #b7b1a3; }
+.hp-field { position: absolute; left: -9999px; }
+
+/* ---------- Planned-tier banner ---------- */
+.planned-banner {
+  background: var(--cream-deep); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px 22px; display: flex; gap: 12px; align-items: flex-start; margin-bottom: 30px;
+}
+.planned-banner .tagword { font-weight: 700; color: var(--sage-deep); }
+.planned-banner p { color: var(--muted); font-size: 0.95rem; margin: 0; }
+
+/* ---------- Simple legal/doc page ---------- */
+.doc-page { max-width: 760px; }
+.doc-page h2 { font-size: 1.5rem; margin: 32px 0 12px; }
+.doc-page p, .doc-page li { color: var(--charcoal-soft); font-size: 1rem; margin-bottom: 12px; }
+.doc-page ul { margin: 0 0 16px 20px; }
+.doc-page .updated { color: var(--muted); font-size: 0.9rem; }

@@ -3,8 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Toothpencil — The Miswak Pencil & Charcoal Paste</title>
-<meta name="description" content="Toothpencil reinvents the 1,000-year-old miswak stick as a sharpenable pencil, paired with fluoride-free activated charcoal toothpaste. Naturally antibacterial. Plastic-free. Delivered.">
+<title>Toothpencil — The Sharpenable Miswak Toothbrush (Coming to Kickstarter)</title>
+<meta name="description" content="A plastic-free miswak stick you sharpen instead of replace, paired with a fluoride-free charcoal paste. Coming to Kickstarter in spring 2027 — join the waitlist.">
+<link rel="canonical" href="https://toothpencil.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Toothpencil — The Sharpenable Miswak Toothbrush">
+<meta property="og:description" content="A plastic-free miswak stick you sharpen instead of replace. Coming to Kickstarter, spring 2027 — join the waitlist.">
+<meta property="og:url" content="https://toothpencil.com/">
+<meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -12,18 +19,24 @@
 </head>
 <body>
 
+<!-- Hidden form for Netlify Forms detection at build time -->
+<form name="waitlist" netlify netlify-honeypot="bot-field" hidden>
+  <input type="email" name="email">
+  <input type="text" name="bot-field">
+</form>
+
 <!-- HEADER -->
 <header class="site-header">
   <div class="wrap nav">
     <a href="index.html" class="brand"><span class="mark"></span>Toothpencil</a>
     <nav class="nav-links" id="navlinks">
       <a href="index.html" class="active">Home</a>
-      <a href="product.html">Shop</a>
+      <a href="product.html">The Product</a>
       <a href="about.html">Our Story</a>
-      <a href="subscribe.html">Subscribe</a>
+      <a href="subscribe.html">Join the Waitlist</a>
     </nav>
     <div class="nav-cta">
-      <a href="subscribe.html" class="btn btn-primary">Get Started</a>
+      <a href="subscribe.html" class="btn btn-primary">Notify me</a>
       <button class="nav-toggle" id="navtoggle" aria-label="Menu">☰</button>
     </div>
   </div>
@@ -33,18 +46,16 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Ancient ritual, redesigned</span>
-      <h1>Brush like it's<br>the year 900.</h1>
-      <p class="lede">Meet the Toothpencil — the WHO-recognized miswak stick, reimagined as a sharpenable pencil. Paired with our fluoride-free charcoal paste for a cleaner clean, zero plastic, and a mouth that actually feels alive.</p>
-      <div class="hero-cta">
-        <a href="subscribe.html" class="btn btn-primary">Start your ritual — $12/mo</a>
-        <a href="product.html" class="btn btn-ghost">Shop the pencil</a>
-      </div>
-      <div class="hero-proof">
-        <div class="stat"><b>1,000+</b><span>years of proven use</span></div>
-        <div class="stat"><b>0g</b><span>plastic per stick</span></div>
-        <div class="stat"><b>4.8★</b><span>from 3,200 reviews</span></div>
-      </div>
+      <span class="soon-pill"><span class="dot"></span>Coming to Kickstarter · Spring 2027</span>
+      <h1 style="margin-top:20px;">Brush like it's<br>the year 900.</h1>
+      <p class="lede">A sharpenable miswak stick and a fluoride-free charcoal paste, designed to be plastic-free. We're funding our first production run on Kickstarter — join the waitlist and we'll email you the moment it opens.</p>
+      <form class="waitlist-form" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+        <input type="hidden" name="form-name" value="waitlist">
+        <p class="hp-field"><label>Leave this empty: <input name="bot-field"></label></p>
+        <input type="email" name="email" placeholder="you@email.com" aria-label="Email address" required>
+        <button type="submit" class="btn btn-primary">Notify me at launch</button>
+      </form>
+      <p class="waitlist-note">No spam, no charge today. Just one email when the campaign goes live.</p>
     </div>
     <div class="hero-visual">
       <div class="pencil"><span class="band"></span><span class="logo">TOOTHPENCIL</span></div>
@@ -55,37 +66,37 @@
 <!-- TRUST BAR -->
 <div class="trust">
   <div class="wrap">
-    <span>Fluoride-free</span>
-    <span>Plastic-free</span>
+    <span>Sharpenable, not disposable</span>
+    <span>Plastic-free stick</span>
+    <span>Fluoride-free paste</span>
+    <span>Recyclable aluminum tube</span>
     <span>Vegan & cruelty-free</span>
-    <span>WHO-recognized</span>
-    <span>Plants a tree per order</span>
   </div>
 </div>
 
-<!-- BENEFITS -->
+<!-- WHAT IT IS -->
 <section>
   <div class="wrap">
     <div class="section-head center">
-      <span class="eyebrow">Why it works</span>
-      <h2>Nature already solved oral care.</h2>
-      <p>The miswak (Salvadora persica) has been cleaning teeth for a millennium. We just gave it a point, a grip, and a refill plan.</p>
+      <span class="eyebrow">What it is</span>
+      <h2>An ancient ritual, redesigned.</h2>
+      <p>The miswak — a chewing stick used for centuries — shaped into a pencil you sharpen instead of a brush you throw away.</p>
     </div>
     <div class="grid-3">
       <div class="card">
-        <div class="ico">🦠</div>
-        <h3>Naturally antibacterial</h3>
-        <p>Salvadora persica is rich in compounds shown to fight the bacteria behind plaque and cavities — no synthetic additives required.</p>
-      </div>
-      <div class="card">
         <div class="ico">✏️</div>
         <h3>Sharpen, don't toss</h3>
-        <p>When bristles wear, sharpen the tip like a pencil to reveal fresh fibers. One stick lasts weeks instead of a plastic brush every three months.</p>
+        <p>When the fibers wear down, sharpen the tip with the included cedar sharpener to expose fresh ones — instead of binning a plastic brush every few months.</p>
       </div>
       <div class="card">
-        <div class="ico">🌑</div>
-        <h3>Charcoal that lifts stains</h3>
-        <p>Our fluoride-free activated charcoal paste gently polishes surface stains and neutralizes odor while you brush the miswak way.</p>
+        <div class="ico">🌿</div>
+        <h3>Simple materials</h3>
+        <p>A single stem of Salvadora persica wood, plus a fluoride-free, SLS-free charcoal paste in a recyclable aluminum tube. No batteries, no plastic handle.</p>
+      </div>
+      <div class="card">
+        <div class="ico">🕰️</div>
+        <h3>A living tradition</h3>
+        <p>Miswak (also called siwak) has been used across the Middle East, Africa and South Asia for generations. We want to honor that tradition and source it with care.</p>
       </div>
     </div>
   </div>
@@ -98,12 +109,12 @@
     <div>
       <span class="eyebrow">The stick</span>
       <h2>A toothbrush you sharpen, not replace.</h2>
-      <p>Each Toothpencil is a single stem of naturally harvested Salvadora persica, shaped into a comfortable hexagonal grip with a pre-frayed bristle tip. The mechanical action of the soft wood fibers cleans between teeth the way floss wishes it could.</p>
+      <p>Each Toothpencil is a single stem of Salvadora persica, shaped into a comfortable hexagonal grip with a pre-frayed bristle tip. When the fibers wear, you sharpen a fresh point — the way you would a pencil.</p>
       <ul class="check-list">
         <li>Pre-frayed, ready-to-brush tip</li>
         <li>Sharpen with the included cedar sharpener</li>
-        <li>Naturally releases fluoride, silica & vitamin C</li>
-        <li>Fully compostable at end of life</li>
+        <li>A single piece of natural wood — no plastic handle</li>
+        <li>Designed to compost at end of life (we'll confirm the shipped stick has no coatings before we claim it)</li>
       </ul>
     </div>
   </div>
@@ -115,68 +126,59 @@
     <div class="split-media charcoal">Charcoal Paste</div>
     <div>
       <span class="eyebrow">The paste</span>
-      <h2>Black paste. Brighter smile.</h2>
-      <p>Formulated to pair with the miswak ritual, our activated charcoal toothpaste is fluoride-free, SLS-free, and mint-forward. It binds to surface stains and lifts them away, leaving breath fresh without the burn.</p>
+      <h2>A mint-forward polish for the ritual.</h2>
+      <p>Formulated to pair with the miswak stick, our charcoal paste is fluoride-free and SLS-free. If you prefer added fluoride, use a fluoride toothpaste with your Toothpencil, or brush with the stick on its own.</p>
       <ul class="check-list">
         <li>Coconut-shell activated charcoal</li>
-        <li>Hydroxyapatite for enamel support</li>
-        <li>Peppermint & eucalyptus, nothing artificial</li>
-        <li>Aluminum tube — endlessly recyclable</li>
+        <li>With hydroxyapatite, peppermint and eucalyptus</li>
+        <li>Fluoride-free and SLS-free</li>
+        <li>Recyclable aluminum tube</li>
       </ul>
     </div>
   </div>
 </section>
 
-<!-- HOW IT WORKS -->
+<!-- EVIDENCE, PLAINLY -->
 <section style="background:var(--cream); border-top:1px solid var(--line); border-bottom:1px solid var(--line);">
+  <div class="wrap" style="max-width:820px;">
+    <div class="section-head center" style="margin-left:auto;margin-right:auto;">
+      <span class="eyebrow">The evidence, plainly</span>
+      <h2>Honest about what a stick can do.</h2>
+    </div>
+    <p style="text-align:center; color:var(--charcoal-soft); font-size:1.08rem;">
+      The World Health Organization has advised using natural chewing sticks for oral hygiene (WHO, 1987). A 2021 systematic review found Salvadora persica chewing sticks controlled plaque comparably to a standard toothbrush, though it noted the studies were few and small. We don't claim Toothpencil treats or prevents any disease — it's a toothbrush alternative, and your dentist is still the right person to ask about your teeth. We'll publish our sources in full on the campaign page.
+    </p>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
   <div class="wrap">
     <div class="section-head center">
       <span class="eyebrow">The ritual</span>
-      <h2>Three steps to a cleaner clean.</h2>
+      <h2>Three steps, no batteries.</h2>
     </div>
     <div class="steps">
       <div class="step"><div class="num">01</div><h3>Dab</h3><p>Add a pea of charcoal paste to your pre-frayed Toothpencil tip.</p></div>
-      <div class="step"><div class="num">02</div><h3>Brush</h3><p>Work the soft fibers along the gumline for two minutes, no batteries needed.</p></div>
-      <div class="step"><div class="num">03</div><h3>Sharpen</h3><p>Every few days, sharpen a fresh tip. When the stick runs low, your refill's already on the way.</p></div>
+      <div class="step"><div class="num">02</div><h3>Brush</h3><p>Work the soft fibers along the gumline for two minutes. It takes a little practice — most people find their technique within a week.</p></div>
+      <div class="step"><div class="num">03</div><h3>Sharpen</h3><p>Every few days, sharpen a fresh tip with the cedar sharpener.</p></div>
     </div>
   </div>
 </section>
 
-<!-- REVIEWS -->
-<section class="reviews">
-  <div class="wrap">
-    <div class="section-head center">
-      <span class="eyebrow">Loved out loud</span>
-      <h2>4.8 stars from 3,200 mouths.</h2>
-    </div>
-    <div class="grid-3">
-      <div class="review">
-        <div class="stars">★★★★★</div>
-        <p>"I was skeptical about a 'stick,' but my hygienist literally asked what I changed. Less plaque, and I'm off the plastic-brush treadmill."</p>
-        <div class="who">Dana R. <span>Subscriber, 8 months</span></div>
-      </div>
-      <div class="review">
-        <div class="stars">★★★★★</div>
-        <p>"The charcoal paste is the first natural toothpaste that actually feels fresh. No weird aftertaste, and my coffee stains are fading."</p>
-        <div class="who">Marcus T. <span>Verified buyer</span></div>
-      </div>
-      <div class="review">
-        <div class="stars">★★★★☆</div>
-        <p>"Took a week to get the technique down, but now I genuinely look forward to brushing. Travels great — no charger, no problem."</p>
-        <div class="who">Priya S. <span>Subscriber, 4 months</span></div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA BAND -->
-<section>
+<!-- CTA / WAITLIST -->
+<section style="padding-top:0;">
   <div class="wrap">
     <div class="cta-band">
-      <span class="eyebrow" style="color:#d5e0d8;">Start today</span>
-      <h2>Your first ritual, on us.</h2>
-      <p>Every plan ships free and starts with a full Toothpencil starter kit. Pause, skip, or cancel anytime.</p>
-      <a href="subscribe.html" class="btn btn-gold">See subscription plans</a>
+      <span class="eyebrow" style="color:#d5e0d8;">Be first in line</span>
+      <h2>Join the waitlist.</h2>
+      <p>We're launching on Kickstarter in spring 2027. Join the list for early-bird pricing and a heads-up the day the campaign opens.</p>
+      <form class="waitlist-form on-dark" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html" style="margin:0 auto; justify-content:center;">
+        <input type="hidden" name="form-name" value="waitlist">
+        <p class="hp-field"><label>Leave this empty: <input name="bot-field"></label></p>
+        <input type="email" name="email" placeholder="you@email.com" aria-label="Email address" required>
+        <button type="submit" class="btn btn-gold">Notify me</button>
+      </form>
     </div>
   </div>
 </section>
@@ -187,33 +189,30 @@
     <div class="footer-grid">
       <div>
         <div class="brand" style="color:var(--cream);"><span class="mark"></span>Toothpencil</div>
-        <p class="tag">The ancient miswak ritual, reimagined for the modern bathroom. Plastic-free oral care that plants a tree with every order.</p>
+        <p class="tag">The ancient miswak ritual, reimagined for the modern bathroom. A plastic-free toothbrush you sharpen instead of replace. Coming to Kickstarter, spring 2027.</p>
       </div>
       <div class="footer-col">
-        <h4>Shop</h4>
-        <a href="product.html">The Toothpencil</a>
-        <a href="product.html">Charcoal Paste</a>
-        <a href="subscribe.html">Starter Kit</a>
-        <a href="subscribe.html">Gift a ritual</a>
-      </div>
-      <div class="footer-col">
-        <h4>Company</h4>
+        <h4>Explore</h4>
+        <a href="product.html">The Product</a>
         <a href="about.html">Our Story</a>
-        <a href="about.html">Sustainability</a>
-        <a href="about.html">The Science</a>
-        <a href="subscribe.html">Subscribe</a>
+        <a href="faq.html">FAQ</a>
       </div>
       <div class="footer-col">
-        <h4>Support</h4>
-        <a href="#">Contact</a>
-        <a href="#">Shipping</a>
-        <a href="#">Returns</a>
-        <a href="#">FAQ</a>
+        <h4>Campaign</h4>
+        <a href="subscribe.html">Join the Waitlist</a>
+        <a href="about.html#sustainability">Sustainability</a>
+        <a href="mailto:hello@toothpencil.com">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Legal</h4>
+        <a href="privacy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="accessibility.html">Accessibility</a>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© 2026 Toothpencil. All rights reserved.</span>
-      <span>Privacy · Terms · Accessibility</span>
+      <span>© 2026 Toothpencil. A pre-launch project — nothing is for sale yet.</span>
+      <span>hello@toothpencil.com</span>
     </div>
   </div>
 </footer>
