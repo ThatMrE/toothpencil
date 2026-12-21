@@ -7,6 +7,14 @@
 <meta name="description" content="Frequently asked questions about Toothpencil, the sharpenable miswak toothbrush launching on Kickstarter in spring 2027.">
 <link rel="canonical" href="https://toothpencil.com/faq.html">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toothpencil">
+<meta property="og:title" content="FAQ — Toothpencil">
+<meta property="og:description" content="Frequently asked questions about Toothpencil, the sharpenable miswak toothbrush launching on Kickstarter in spring 2027.">
+<meta property="og:url" content="https://toothpencil.com/faq.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="FAQ — Toothpencil">
+<meta name="twitter:description" content="Frequently asked questions about Toothpencil, the sharpenable miswak toothbrush launching on Kickstarter in spring 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
@@ -16,7 +24,7 @@
   <div class="wrap nav">
     <a href="index.html" class="brand"><span class="mark"></span>Toothpencil</a>
     <nav class="nav-links" id="navlinks"><a href="index.html">Home</a><a href="product.html">The Product</a><a href="about.html">Our Story</a><a href="subscribe.html">Join the Waitlist</a></nav>
-    <div class="nav-cta"><a href="subscribe.html" class="btn btn-primary">Notify me</a><button class="nav-toggle" id="navtoggle" aria-label="Menu">☰</button></div>
+    <div class="nav-cta"><a href="subscribe.html" class="btn btn-primary">Notify me</a><button class="nav-toggle" id="navtoggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button></div>
   </div>
 </header>
 
@@ -47,6 +55,6 @@
   </div>
   <div class="footer-bottom"><span>© 2026 Toothpencil. A pre-launch project — nothing is for sale yet.</span><span>hello@toothpencil.com</span></div></div>
 </footer>
-<script>const t=document.getElementById('navtoggle'),l=document.getElementById('navlinks');if(t)t.addEventListener('click',()=>l.classList.toggle('open'));</script>
+<script>const t=document.getElementById('navtoggle'),l=document.getElementById('navlinks');if(t&&l)t.addEventListener('click',()=>{const open=l.classList.toggle('open');t.setAttribute('aria-expanded',open?'true':'false');});</script>
 </body>
 </html>

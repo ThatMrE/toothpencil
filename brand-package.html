@@ -4,6 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Toothpencil 🦷✏️ Brand Package</title>
+<meta name="description" content="Toothpencil brand colors, type, voice, and logo usage.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Inter:wght@300;400;600;700;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
 <style>
 :root {
@@ -177,6 +179,10 @@ h3 { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 1.3rem; marg
   transform: translateY(-3px);
   box-shadow: 0 8px 30px rgba(0,0,0,0.08);
 }
+@media (prefers-reduced-motion: reduce) {
+  .tagline-card { transition: none; }
+  .tagline-card:hover { transform: none; }
+}
 
 .tagline-card .text {
   font-family: 'Caveat', cursive;
@@ -187,9 +193,10 @@ h3 { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 1.3rem; marg
 
 .tagline-card .context {
   font-size: 0.8rem;
-  color: #888;
+  color: #5c5c5c;
   font-family: 'Space Mono', monospace;
 }
+.tagline-card.featured .context { color: #e6e2d8; }
 
 .tagline-card.featured {
   background: var(--charcoal);
@@ -853,8 +860,8 @@ h3 { font-family: 'Inter', sans-serif; font-weight: 700; font-size: 1.3rem; marg
     <!-- Email -->
     <div class="mockup-card">
       <div class="mockup-visual" style="background: var(--tooth-white); flex-direction: column; text-align: left; padding: 30px;">
-        <div style="font-family: 'Space Mono', monospace; font-size: 0.65rem; color: #999; margin-bottom: 5px;">FROM: hello@toothpencil.com</div>
-        <div style="font-family: 'Space Mono', monospace; font-size: 0.65rem; color: #999; margin-bottom: 15px;">SUBJ: Your Pencil Case is on its way 🦷✏️</div>
+        <div style="font-family: 'Space Mono', monospace; font-size: 0.65rem; color: #5c5c5c; margin-bottom: 5px;">FROM: hello@toothpencil.com</div>
+        <div style="font-family: 'Space Mono', monospace; font-size: 0.65rem; color: #5c5c5c; margin-bottom: 15px;">SUBJ: Your Pencil Case is on its way 🦷✏️</div>
         <div style="font-family: 'Caveat', cursive; font-size: 1.6rem; margin-bottom: 10px;">Hey, sharpie!</div>
         <div style="font-size: 0.85rem; line-height: 1.6;">Your quarterly Toothpencil is packed and shipping today. This season's edition: <strong>Winter Peppermint</strong>. Your bathroom is about to get a whole lot fresher.</div>
       </div>

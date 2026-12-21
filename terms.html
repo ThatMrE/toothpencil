@@ -7,6 +7,14 @@
 <meta name="description" content="Terms for using the Toothpencil pre-launch website.">
 <link rel="canonical" href="https://toothpencil.com/terms.html">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Toothpencil">
+<meta property="og:title" content="Terms — Toothpencil">
+<meta property="og:description" content="Terms for using the Toothpencil pre-launch website.">
+<meta property="og:url" content="https://toothpencil.com/terms.html">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Terms — Toothpencil">
+<meta name="twitter:description" content="Terms for using the Toothpencil pre-launch website.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
@@ -15,8 +23,8 @@
 <header class="site-header">
   <div class="wrap nav">
     <a href="index.html" class="brand"><span class="mark"></span>Toothpencil</a>
-    <nav class="nav-links"><a href="index.html">Home</a><a href="product.html">The Product</a><a href="about.html">Our Story</a><a href="subscribe.html">Join the Waitlist</a></nav>
-    <div class="nav-cta"><a href="subscribe.html" class="btn btn-primary">Notify me</a></div>
+    <nav class="nav-links" id="navlinks"><a href="index.html">Home</a><a href="product.html">The Product</a><a href="about.html">Our Story</a><a href="subscribe.html">Join the Waitlist</a></nav>
+    <div class="nav-cta"><a href="subscribe.html" class="btn btn-primary">Notify me</a><button class="nav-toggle" id="navtoggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button></div>
   </div>
 </header>
 
@@ -39,5 +47,6 @@
 <footer class="site-footer"><div class="wrap"><div class="footer-bottom" style="border:none;padding-top:0;">
   <span>© 2026 Toothpencil. A pre-launch project — nothing is for sale yet.</span><span>hello@toothpencil.com</span>
 </div></div></footer>
+<script>const t=document.getElementById('navtoggle'),l=document.getElementById('navlinks');if(t&&l)t.addEventListener('click',()=>{const open=l.classList.toggle('open');t.setAttribute('aria-expanded',open?'true':'false');});</script>
 </body>
 </html>

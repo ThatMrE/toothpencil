@@ -11,7 +11,10 @@
 <meta property="og:title" content="Our Story — Toothpencil">
 <meta property="og:description" content="Why we reimagined the miswak chewing stick as a modern, plastic-free ritual.">
 <meta property="og:url" content="https://toothpencil.com/about.html">
+<meta property="og:site_name" content="Toothpencil">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Our Story — Toothpencil">
+<meta name="twitter:description" content="Why we reimagined the miswak chewing stick as a modern, plastic-free ritual.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -30,7 +33,7 @@
     </nav>
     <div class="nav-cta">
       <a href="subscribe.html" class="btn btn-primary">Notify me</a>
-      <button class="nav-toggle" id="navtoggle" aria-label="Menu">☰</button>
+      <button class="nav-toggle" id="navtoggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
     </div>
   </div>
 </header>
@@ -65,17 +68,17 @@
     </div>
     <div class="grid-3">
       <div class="card" style="background:var(--charcoal-soft);border-color:#3a382e;">
-        <div class="ico" style="background:#3a382e;">🌍</div>
+        <div class="ico" style="background:#3a382e;" aria-hidden="true">🌍</div>
         <h3 style="color:var(--cream);">WHO guidance (1987)</h3>
         <p style="color:#cfc9ba;">The World Health Organization has advised using natural chewing sticks for oral hygiene. We cite that, rather than saying we're "WHO-approved."</p>
       </div>
       <div class="card" style="background:var(--charcoal-soft);border-color:#3a382e;">
-        <div class="ico" style="background:#3a382e;">📊</div>
+        <div class="ico" style="background:#3a382e;" aria-hidden="true">📊</div>
         <h3 style="color:var(--cream);">Comparable plaque control</h3>
         <p style="color:#cfc9ba;">A 2021 systematic review found miswak controlled plaque comparably to a standard toothbrush — while noting the studies were few and small.</p>
       </div>
       <div class="card" style="background:var(--charcoal-soft);border-color:#3a382e;">
-        <div class="ico" style="background:#3a382e;">🦷</div>
+        <div class="ico" style="background:#3a382e;" aria-hidden="true">🦷</div>
         <h3 style="color:var(--cream);">Not a treatment</h3>
         <p style="color:#cfc9ba;">Toothpencil is a toothbrush alternative. We don't claim it treats or prevents any disease — a dentist is the right person for that.</p>
       </div>
@@ -106,7 +109,7 @@
 <section style="background:var(--cream);border-top:1px solid var(--line);">
   <div class="wrap">
     <div class="cta-band">
-      <span class="eyebrow" style="color:#d5e0d8;">Join us early</span>
+      <span class="eyebrow" style="color:var(--cream);">Join us early</span>
       <h2>Brush better. Waste less.</h2>
       <p>We're launching on Kickstarter in spring 2027. Join the waitlist and we'll email you when it opens.</p>
       <a href="subscribe.html" class="btn btn-gold">Join the waitlist</a>
@@ -151,7 +154,10 @@
 <script>
   const t = document.getElementById('navtoggle');
   const l = document.getElementById('navlinks');
-  if (t) t.addEventListener('click', () => l.classList.toggle('open'));
+  if (t && l) t.addEventListener('click', () => {
+    const open = l.classList.toggle('open');
+    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
 </script>
 </body>
 </html>

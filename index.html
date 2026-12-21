@@ -11,7 +11,10 @@
 <meta property="og:title" content="Toothpencil — The Sharpenable Miswak Toothbrush">
 <meta property="og:description" content="A plastic-free miswak stick you sharpen instead of replace. Coming to Kickstarter, spring 2027 — join the waitlist.">
 <meta property="og:url" content="https://toothpencil.com/">
+<meta property="og:site_name" content="Toothpencil">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Toothpencil — The Sharpenable Miswak Toothbrush">
+<meta name="twitter:description" content="A plastic-free miswak stick you sharpen instead of replace. Coming to Kickstarter, spring 2027 — join the waitlist.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -37,7 +40,7 @@
     </nav>
     <div class="nav-cta">
       <a href="subscribe.html" class="btn btn-primary">Notify me</a>
-      <button class="nav-toggle" id="navtoggle" aria-label="Menu">☰</button>
+      <button class="nav-toggle" id="navtoggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
     </div>
   </div>
 </header>
@@ -51,17 +54,17 @@
       <p class="lede">A sharpenable miswak stick and a fluoride-free charcoal paste, designed to be plastic-free. We're funding our first production run on Kickstarter — join the waitlist and we'll email you the moment it opens.</p>
       <form class="waitlist-form" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
         <input type="hidden" name="form-name" value="waitlist">
-        <p class="hp-field"><label>Leave this empty: <input name="bot-field"></label></p>
+        <p class="hp-field" aria-hidden="true"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <input type="email" name="email" placeholder="you@email.com" aria-label="Email address" required>
         <button type="submit" class="btn btn-primary">Notify me at launch</button>
       </form>
       <p class="waitlist-note">No spam, no charge today. Just one email when the campaign goes live.</p>
       <div class="hero-actions">
-        <a class="btn btn-ghost ks-follow" data-fallback="subscribe.html#waitlist">Follow on Kickstarter</a>
+        <a class="btn btn-ghost ks-follow" href="subscribe.html#waitlist" data-fallback="subscribe.html#waitlist">Follow on Kickstarter</a>
         <span class="ks-pending">Our Kickstarter page opens soon — the waitlist works today.</span>
       </div>
     </div>
-    <div class="hero-visual">
+    <div class="hero-visual" aria-hidden="true">
       <div class="pencil"><span class="band"></span><span class="logo">TOOTHPENCIL</span></div>
     </div>
   </div>
@@ -88,17 +91,17 @@
     </div>
     <div class="grid-3">
       <div class="card">
-        <div class="ico">✏️</div>
+        <div class="ico" aria-hidden="true">✏️</div>
         <h3>Sharpen, don't toss</h3>
         <p>When the fibers wear down, sharpen the tip with the included cedar sharpener to expose fresh ones — instead of binning a plastic brush every few months.</p>
       </div>
       <div class="card">
-        <div class="ico">🌿</div>
+        <div class="ico" aria-hidden="true">🌿</div>
         <h3>Simple materials</h3>
         <p>A single stem of Salvadora persica wood, plus a fluoride-free, SLS-free charcoal paste in a recyclable aluminum tube. No batteries, no plastic handle.</p>
       </div>
       <div class="card">
-        <div class="ico">🕰️</div>
+        <div class="ico" aria-hidden="true">🕰️</div>
         <h3>A living tradition</h3>
         <p>Miswak (also called siwak) has been used across the Middle East, Africa and South Asia for generations. We want to honor that tradition and source it with care.</p>
       </div>
@@ -174,16 +177,16 @@
 <section style="padding-top:0;">
   <div class="wrap">
     <div class="cta-band">
-      <span class="eyebrow" style="color:#d5e0d8;">Be first in line</span>
+      <span class="eyebrow" style="color:var(--cream);">Be first in line</span>
       <h2>Join the waitlist.</h2>
       <p>We're launching on Kickstarter in spring 2027. Join the list for early-bird pricing and a heads-up the day the campaign opens.</p>
       <form class="waitlist-form on-dark" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html" style="margin:0 auto; justify-content:center;">
         <input type="hidden" name="form-name" value="waitlist">
-        <p class="hp-field"><label>Leave this empty: <input name="bot-field"></label></p>
+        <p class="hp-field" aria-hidden="true"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <input type="email" name="email" placeholder="you@email.com" aria-label="Email address" required>
         <button type="submit" class="btn btn-gold">Notify me</button>
       </form>
-      <p style="margin-top:18px;"><a class="btn btn-light ks-follow" data-fallback="subscribe.html#waitlist">Follow on Kickstarter</a><span class="ks-pending on-dark"> &nbsp;Page opens soon.</span></p>
+      <p style="margin-top:18px;"><a class="btn btn-light ks-follow" href="subscribe.html#waitlist" data-fallback="subscribe.html#waitlist">Follow on Kickstarter</a><span class="ks-pending on-dark"> &nbsp;Page opens soon.</span></p>
     </div>
   </div>
 </section>
@@ -225,7 +228,10 @@
 <script>
   const t = document.getElementById('navtoggle');
   const l = document.getElementById('navlinks');
-  if (t) t.addEventListener('click', () => l.classList.toggle('open'));
+  if (t && l) t.addEventListener('click', () => {
+    const open = l.classList.toggle('open');
+    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
 </script>
 <script src="/ks.js" defer></script>
 </body>
