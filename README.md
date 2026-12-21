@@ -1,6 +1,6 @@
 # Toothpencil
 
-Marketing site for **Toothpencil** — a sharpenable, plastic-free miswak stick and a fluoride-free charcoal paste, coming to Kickstarter in spring 2027.
+Marketing site for **Toothpencil** — a sharpenable, plastic-free miswak stick, coming to Kickstarter on October 5, 2027. Final pricing and reward tiers will be announced with the campaign. The current delivery estimate for the first run is February 2028.
 
 **Live site:** [https://toothpencil.com](https://toothpencil.com)
 
@@ -9,16 +9,16 @@ Plain HTML and CSS. Netlify publishes the repository root (`publish = "."`). The
 ## Pages
 
 - `index.html` — home and waitlist
-- `product.html` — starter kit preview
-- `about.html` — story, evidence, and sustainability
-- `subscribe.html` — waitlist and planned pledge tiers
+- `product.html` — product preview (contents can still change)
+- `about.html` — story, claim limits, and sustainability
+- `subscribe.html` — waitlist; pricing and tiers are not listed
 - `faq.html` — questions
 - `privacy.html`, `terms.html`, `accessibility.html` — policies
 - `thanks.html` — waitlist confirmation
+- `success.html` — immediate redirect to `thanks.html`
 - `styles.css` — shared design system
 - `favicon.svg` — site icon
-
-`Toothpencil/` is an earlier draft and is not linked from the live pages.
+- `ks.js` — points “Follow on Kickstarter” at the waitlist until a campaign URL is set
 
 ## Local preview
 
