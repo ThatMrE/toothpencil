@@ -11,7 +11,10 @@
 <meta property="og:title" content="Join the Toothpencil Waitlist">
 <meta property="og:description" content="Early-bird access when our Kickstarter opens, spring 2027. See the planned reward tiers.">
 <meta property="og:url" content="https://toothpencil.com/subscribe.html">
+<meta property="og:site_name" content="Toothpencil">
 <meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Join the Toothpencil Waitlist">
+<meta name="twitter:description" content="Early-bird access when our Kickstarter opens, spring 2027. See the planned reward tiers.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -30,7 +33,7 @@
     </nav>
     <div class="nav-cta">
       <a href="#waitlist" class="btn btn-primary">Notify me</a>
-      <button class="nav-toggle" id="navtoggle" aria-label="Menu">☰</button>
+      <button class="nav-toggle" id="navtoggle" aria-label="Menu" aria-expanded="false" aria-controls="navlinks">☰</button>
     </div>
   </div>
 </header>
@@ -42,13 +45,13 @@
   <p>Toothpencil launches on Kickstarter in spring 2027. Join the waitlist for early-bird pricing and a heads-up the morning the campaign opens. No charge today — nothing here is for sale yet.</p>
   <form class="waitlist-form" name="waitlist" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html" style="margin:26px auto 0; justify-content:center;">
     <input type="hidden" name="form-name" value="waitlist">
-    <p class="hp-field"><label>Leave this empty: <input name="bot-field"></label></p>
+    <p class="hp-field" aria-hidden="true"><label>Leave this empty: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
     <input type="email" name="email" placeholder="you@email.com" aria-label="Email address" required>
     <button type="submit" class="btn btn-primary">Notify me at launch</button>
   </form>
   <p class="waitlist-note">We'll only email you about the launch. Unsubscribe anytime.</p>
   <div class="hero-actions" style="justify-content:center;">
-    <a class="btn btn-ghost ks-follow" data-fallback="#waitlist">Follow on Kickstarter</a>
+    <a class="btn btn-ghost ks-follow" href="#waitlist" data-fallback="#waitlist">Follow on Kickstarter</a>
     <span class="ks-pending">Our Kickstarter page opens soon — the waitlist works today.</span>
   </div>
 </section>
@@ -93,7 +96,7 @@
       </div>
 
       <div class="plan">
-        <span class="tag" style="background:var(--sage);color:var(--cream);">For the home</span>
+        <span class="tag" style="background:var(--sage-deep);color:var(--cream);">For the home</span>
         <h3>Family Bathroom</h3>
         <div class="price">~$99<small> pledge</small></div>
         <p class="plan-desc">Enough sticks and paste for a household of four.</p>
@@ -117,9 +120,9 @@
       <h2>The waitlist pays off.</h2>
     </div>
     <div class="grid-3">
-      <div class="card"><div class="ico">⏰</div><h3>Launch-day access</h3><p>Early-bird tiers are limited and tend to sell out first. Waitlist members hear the moment we open.</p></div>
-      <div class="card"><div class="ico">💬</div><h3>A say in the product</h3><p>We'll ask early members for feedback on sticks, paste, and packaging before the final run.</p></div>
-      <div class="card"><div class="ico">🔕</div><h3>No spam</h3><p>One launch email, plus the occasional honest update. We won't sell your address or flood your inbox.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">⏰</div><h3>Launch-day access</h3><p>Early-bird tiers are limited and tend to sell out first. Waitlist members hear the moment we open.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">💬</div><h3>A say in the product</h3><p>We'll ask early members for feedback on sticks, paste, and packaging before the final run.</p></div>
+      <div class="card"><div class="ico" aria-hidden="true">🔕</div><h3>No spam</h3><p>One launch email, plus the occasional honest update. We won't sell your address or flood your inbox.</p></div>
     </div>
   </div>
 </section>
@@ -177,7 +180,10 @@
 <script>
   const t = document.getElementById('navtoggle');
   const l = document.getElementById('navlinks');
-  if (t) t.addEventListener('click', () => l.classList.toggle('open'));
+  if (t && l) t.addEventListener('click', () => {
+    const open = l.classList.toggle('open');
+    t.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
 </script>
 <script src="/ks.js" defer></script>
 </body>
